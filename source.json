@@ -1,0 +1,30 @@
+{
+  "name": "YTKACE",
+  "identifier": "com.itzzace.feather",
+  "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+  "website": "https://github.com/itzzace/ytkace",
+  "apps": [
+    {
+      "name": "YTKACE",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "itzzace",
+      "subtitle": "YouTube 21.50.4 • iOS 17+",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "version": "1.2.2",
+      "versionDate": "2026-12-13T21:15:42Z",
+      "size": 146182910,
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+      "localizedDescription": "Unofficial YouTube enhancement.",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-12-13T21:15:42Z",
+          "size": 146182910,
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+          "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.50.4\n• Pause and resume downloads\n• Added YTKACE Compact tab bar (about the size of YouTube's)\n• Added Portrait Fullscreen\n• Added Still Frame Thumbnails\n• Shorts speed up to 5x, plus a Shorts speed button\n• Added Low Contrast\n• Added update alerts\n• Added app icon picker\n• Added 120 Hz\n• Added Quick Setup on first launch\n• Added Fullscreen When Unfolded and Avoid Camera Hole for the iPhone Duo\n• Casting finds TVs on sideloaded installs\n\nFixed:\n• Hide Voice Search not hiding the mic\n• Hold Search to Open Link doing nothing\n• OLED action sheets not going black\n• Renaming the Library tab not sticking\n• Feed posts removing the whole section instead of just the post\n• Custom tabs vanishing on the Shorts tab bar\n• Disable HDR in LiveContainer\n• Crash on video start with Classic Quality Menu\n• Direct download audio quality and untitled playlist downloads\n• Downloads stopping at the length of the playing video\n• Play Shorts Once not working on its own\n• TV stream playback\n\nYouTube 21.50.4 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.2_YouTube_21.50.4.ipa` for iOS 17 and newer\n• `YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa` for iOS 16\n"
+        }
+      ]
+    }
+  ],
+  "news": []
+}

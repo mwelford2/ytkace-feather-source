@@ -1,0 +1,30 @@
+name: Update Feather Source
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Fetch latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/itzzace/ytkace/releases/latest | python3 update.py
+      - name: Publish changes
+        run: |
+          date -u +%Y-%m > .last-active
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source.json .last-active
+          git diff --cached --quiet || (
+            git commit -m "Update Feather source"
+            git push
+          )
